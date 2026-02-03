@@ -1,8 +1,18 @@
 {
   "welcome": "Hello! Welcome to the LINE Bot.",
-  "help": "How to use:\n- Send \"language\" → Change language\n- Send \"help\" → Show this guide",
+  "help": "How to use:\n- \"language\" → Change language\n- \"subscribe\" → Premium membership\n- \"coupon\" → View coupons\n- \"mypage\" → Account info\n- \"help\" → Show this guide",
   "language_select": "Please select a language:",
   "language_changed": "Language changed to English.",
   "unknown": "Sorry, I didn't understand. Please send \"help\".",
-  "echo": "Your message: {message}"
+  "echo": "Your message: {message}",
+  "premium_register": "Subscribe to Premium to access exclusive coupons!\n\nTap the button below to proceed.",
+  "premium_already": "You are already a Premium member!",
+  "premium_welcome": "Welcome to Premium membership!\nHere's your welcome coupon.",
+  "coupon_list_title": "Available coupons:",
+  "coupon_none": "No coupons available.",
+  "coupon_premium_only": "Coupons are for Premium members only.\nSend \"subscribe\" to register.",
+  "mypage_title": "My Page",
+  "mypage_status_free": "Status: Free member",
+  "mypage_status_premium": "Status: Premium member",
+  "mypage_manage": "Tap the button below to manage your membership."
 }

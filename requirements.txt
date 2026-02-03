@@ -4,6 +4,9 @@ line-bot-sdk>=3.0.0
 # Web Framework
 flask>=3.0.0
 
+# Payment
+stripe>=7.0.0
+
 # Environment variables
 python-dotenv>=1.0.0
 

@@ -1,8 +1,18 @@
 {
   "welcome": "你好！欢迎使用LINE机器人。",
-  "help": "使用方法:\n・发送「语言」→ 更改语言\n・发送「帮助」→ 显示此说明",
+  "help": "使用方法:\n・「语言」→ 更改语言\n・「会员注册」→ 高级会员注册\n・「优惠券」→ 优惠券列表\n・「我的页面」→ 会员信息\n・「帮助」→ 显示此说明",
   "language_select": "请选择语言:",
   "language_changed": "语言已更改为中文。",
   "unknown": "抱歉，我不太明白。请发送「帮助」。",
-  "echo": "您的消息: {message}"
+  "echo": "您的消息: {message}",
+  "premium_register": "注册高级会员即可使用专属优惠券！\n\n点击下方按钮进入注册页面。",
+  "premium_already": "您已经是高级会员！",
+  "premium_welcome": "欢迎成为高级会员！\n这是您的欢迎优惠券。",
+  "coupon_list_title": "可用优惠券列表:",
+  "coupon_none": "没有可用的优惠券。",
+  "coupon_premium_only": "优惠券仅限高级会员使用。\n发送「会员注册」进行注册。",
+  "mypage_title": "我的页面",
+  "mypage_status_free": "会员状态: 免费会员",
+  "mypage_status_premium": "会员状态: 高级会员",
+  "mypage_manage": "点击下方按钮管理会员信息。"
 }

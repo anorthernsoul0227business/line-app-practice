@@ -1,0 +1,8 @@
+{
+  "welcome": "你好！欢迎使用LINE机器人。",
+  "help": "使用方法:\n・发送「语言」→ 更改语言\n・发送「帮助」→ 显示此说明",
+  "language_select": "请选择语言:",
+  "language_changed": "语言已更改为中文。",
+  "unknown": "抱歉，我不太明白。请发送「帮助」。",
+  "echo": "您的消息: {message}"
+}

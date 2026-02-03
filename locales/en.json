@@ -1,0 +1,8 @@
+{
+  "welcome": "Hello! Welcome to the LINE Bot.",
+  "help": "How to use:\n- Send \"language\" → Change language\n- Send \"help\" → Show this guide",
+  "language_select": "Please select a language:",
+  "language_changed": "Language changed to English.",
+  "unknown": "Sorry, I didn't understand. Please send \"help\".",
+  "echo": "Your message: {message}"
+}

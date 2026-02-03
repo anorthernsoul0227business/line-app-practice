@@ -1,0 +1,11 @@
+# LINE Bot SDK
+line-bot-sdk>=3.0.0
+
+# Web Framework
+flask>=3.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# For development
+pytest>=8.0.0

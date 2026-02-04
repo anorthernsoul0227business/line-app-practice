@@ -27,3 +27,21 @@
 - Stripeダッシュボードで商品・価格・Webhookの設定が必要
 - Webhook URLの公開設定（ngrok等）が必要
 - 本番環境へのデプロイ設定
+
+## 2026-02-04
+
+### 実施内容
+- LINE Developersチャネル設定完了（クーポンBot Test）
+- .envファイル作成（LINE認証情報設定）
+- ngrokインストール・設定
+- Webhook URL設定（LINE Official Account Manager）
+- ボット動作確認完了
+
+### 成果
+- LINEボットがメッセージに正常応答することを確認
+- 開発環境でのテスト基盤が整った
+
+### 課題・備考
+- Stripeダッシュボードで商品・価格・Webhookの設定が必要
+- 本番環境へのデプロイ設定
+- ngrok URLは再起動時に変更されるため、本番では固定URLが必要
